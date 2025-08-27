@@ -1,0 +1,2 @@
+# aipet_administrator
+aipetのお店専用アプリとウェブレポジトリです
